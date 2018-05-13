@@ -1,1 +1,1 @@
-Welcome to the interview_program wiki!
+# [algorithm problems](https://github.com/nodoco/interview_program/wiki/algorithm-interview-problems).
